@@ -91,7 +91,7 @@ This checks both model hashes, reconstructs the encodings, compares variable map
 - [Biodivine Boolean Models](https://github.com/sybila/biodivine-boolean-models/tree/314b2fed94689c38d3aaaf8101ed622b3501c7f7/models) · Models 268 and 269
 - [Upstream drat-trim](https://github.com/marijnheule/drat-trim/tree/2e3b2dc0ecf938addbd779d42877b6ed69d9a985) (unmodified C source, [MIT license](third_party/drat-trim/LICENSE))
 
-**Project author** · Mehmet Kececi  
-**Solver version** · Kasseline 3.5.0-beta2-alpha4-l2
+**Project author** · Mehmet Keçeci  
+**Solver version** · Kasseline 0.1
 
 When citing this experiment, include the repository URL and commit hash alongside the model sources. The Kasseline solver source is not included.
